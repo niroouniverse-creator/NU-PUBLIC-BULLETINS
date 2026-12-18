@@ -1,12 +1,18 @@
 # Featured Notice — Latest Public N.U Works & Creator Resources
 
-**Updated:** 2026-11-19  
+**Updated:** 2026-12-18  
 **Status:** PUBLIC NETWORK DISCOVERY UPDATE  
 **Scope:** Already-published works on connected N.U public profiles; no unpublished drafts are included.
 
 The N.U public discovery network now indexes a new set of creator resources, research-facing publications, story works and project references from connected N.U Medium profiles.
 
 Under N.U public-network governance, works and links published or registered on the connected official N.U network surfaces are team-approved for network inclusion. This inclusion status does not by itself amend Canon, transfer ownership, grant reproduction/adaptation rights, or imply that every claim has completed scientific or technical review.
+
+
+
+## Featured foundational N.U introduction — 2026-12-18
+
+- [N.U — Niroo Universe](https://medium.com/@The.World.of.Niroo.TWoN.N.C/n-u-bea66efc81e0) — original public introduction, published 2026-10-23. Promoted as a primary discovery route because it introduces the N.U identity and central world vocabulary. This is an indexing/visibility update, not a new publication. The central public index records the article as PARTIALLY_REVIEWED; full reconciliation with later and historical sources remains separate. See the [dedicated featured notice](featured-nu-introduction.md) and [ANN-2026-0013](../boards/announcements.md).
 
 ## Newly surfaced creator and knowledge resources
 
