@@ -27,8 +27,18 @@ These articles are already publicly published on the connected The World of Niro
 | med-2026-0007 | [N.U Ω OMEGAVERSE ENGINE BOOK](https://medium.com/@The.World.of.Niroo.TWoN.N.C/n-u-%CF%89-omegaverse-engine-book-64ca69e68620) | 2026-10-08 | Social interaction/world-experience engine | PUBLISHED; TEAM-APPROVED NETWORK INCLUSION; full-page review pending |
 | med-2026-0008 | [N.U DISCOVERY ATLAS — An Atlas for Discovering the World of Niroo](https://medium.com/@The.World.of.Niroo.TWoN.N.C/n-u-discovery-atlas-dd1889d48b52) | Relative age only; exact publication date unverified (article/profile labels differed at separate retrievals) | Public discovery guide / editorial article | PUBLISHED (canonical page and profile verified); TEAM-APPROVED NETWORK INCLUSION; human-assisted structure/navigation review PASS_WITH_LIMITATIONS; all seven linked destinations opened; cover-image rights and accessibility/SEO remain untested; machine validation NOT_TESTED; see [ANN-2026-0012](announcements.md) |
 
-Publisher/profile shown: The World of Niroo (Medium connected profile). No author identity beyond the public profile/byline is inferred. Last checked: 2026-11-11. Machine validation: NOT_TESTED for all seven items.
+Publisher/profile shown: The World of Niroo (Medium connected profile). No author identity beyond the public profile/byline is inferred. Last checked: 2026-12-18. Machine validation: NOT_TESTED for all seven items.
 
+
+
+
+## Foundational public introduction — highlighted 2026-12-18
+
+| Publication ID | Title / original URL | Date | Type | Public-network status |
+|---|---|---:|---|---|
+| med-2026-0009 | [N.U — Niroo Universe](https://medium.com/@The.World.of.Niroo.TWoN.N.C/n-u-bea66efc81e0) | 2026-10-23 | Foundational N.U introduction / world overview | PUBLISHED; TEAM-APPROVED NETWORK INCLUSION; PARTIALLY_REVIEWED (per central public index); machine validation NOT_TESTED; later-source reconciliation remains separate; see [ANN-2026-0013](announcements.md) and [featured notice](../banners/featured-nu-introduction.md) |
+
+This article was already listed among original public N.U works and in the central public index. This entry adds it to the formal media-publication register and elevates its discovery route; it is not a claim that the article was newly published on 2026-12-18.
 
 ## Listing requirements
 Each published item should include:
