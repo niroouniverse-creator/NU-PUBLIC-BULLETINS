@@ -3,6 +3,7 @@
 A public discovery layer for Niroo Universe (N.U). This repository publishes concise, attributable notices and indexes—not private working material or full copies of third-party works.
 
 ## Featured notices
+1. [N.U — Niroo Universe: Foundational Public Introduction](banners/featured-nu-introduction.md)
 1. [N.U Discovery Atlas](banners/featured-nu-discovery-atlas.md)
 2. [N.U Open Creation Standards & Seed to Product](banners/featured-nu-standards-and-seed-to-product.md)
 3. [N.U Public Protocols for Models and Creators](banners/featured-public-protocols.md)
