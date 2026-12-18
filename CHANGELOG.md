@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0 — 2026-12-18
+- Added a dedicated featured banner for the already-published foundational article “N.U — Niroo Universe”.
+- Added formal media-publication record med-2026-0009 and public announcement ANN-2026-0013.
+- Promoted the article through the public bulletin README, latest-works banner and central public-index README; registered the banner in index.json.
+- Preserved the existing PARTIALLY_REVIEWED status; no new publication, Canon change, rights grant, machine-validation PASS or full-text mirroring is claimed.
+
 ## 1.3.5 — 2026-11-22
 - Updated the existing The Rise of the Shadow reference with a scope-limited human-assisted review note; TOC, POV, attribution, Canon, rights and machine checks remain pending.
 - Added the already-published Parsi Land Niroo Universe creator note to Public References, the public keyword board and the central Public Index. This is a reference/index update, not a new publication or Canon decision.
