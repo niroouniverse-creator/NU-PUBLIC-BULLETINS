@@ -61,7 +61,11 @@ function renderWorks(){
 }
 function renderBoards(){
  const names={'discovery-atlas':'نقشه کشف N.U','announcements':'اعلان‌های عمومی','media-publications':'انتشارات رسانه‌ای','independent-stories':'داستان‌ها و آثار مستقل','future-development-proposals':'پیشنهادهای توسعه','creator-opportunities':'فرصت‌های سازندگان','nu-public-references':'مراجع عمومی N.U','independent-publications':'انتشارات مستقل','public-keyword-index':'نمایه کلیدواژه‌ها'};
- const boardLinks=(state.bulletins.boards||[]).map(b=>({id:b.id,path:b.path,title:names[b.id]||b.id}));\n const policyNames={'policies/listing-policy.md':'سیاست فهرست‌گذاری عمومی','policies/rights-and-attribution.md':'حقوق و انتساب','policies/link-availability-and-reappearance.md':'دسترس‌پذیری و بازگشت پیوندها'};\n (state.bulletins.policies||[]).forEach(path=>boardLinks.push({id:'POLICY',path,title:policyNames[path]||path}));\n (state.bulletins.public_guides||[]).forEach(path=>boardLinks.push({id:'GUIDE',path,title:'راهنمای سازندگان N.U'}));\n $('#boards-grid').innerHTML=boardLinks.map(b=>'<a class="board-link" href="#doc='+encodeURIComponent(b.path)+'"><div><strong>'+esc(b.title)+'</strong><small>'+esc(b.id.toUpperCase())+'</small></div><span>↗</span></a>').join('');
+ const boardLinks=(state.bulletins.boards||[]).map(b=>({id:b.id,path:b.path,title:names[b.id]||b.id}));
+ const policyNames={'policies/listing-policy.md':'سیاست فهرست‌گذاری عمومی','policies/rights-and-attribution.md':'حقوق و انتساب','policies/link-availability-and-reappearance.md':'دسترس‌پذیری و بازگشت پیوندها'};
+ (state.bulletins.policies||[]).forEach(path=>boardLinks.push({id:'POLICY',path,title:policyNames[path]||path}));
+ (state.bulletins.public_guides||[]).forEach(path=>boardLinks.push({id:'GUIDE',path,title:'راهنمای سازندگان N.U'}));
+ $('#boards-grid').innerHTML=boardLinks.map(b=>'<a class="board-link" href="#doc='+encodeURIComponent(b.path)+'"><div><strong>'+esc(b.title)+'</strong><small>'+esc(b.id.toUpperCase())+'</small></div><span>↗</span></a>').join('');
 }
 function renderProtocols(){
  const items=state.protocols?.protocols||[];
@@ -78,7 +82,7 @@ function home(){
  $('#reader').hidden=true;['featured','announcements','works','boards','protocols'].forEach(id=>document.getElementById(id).hidden=false);
  $('.search-band').hidden=false;$('.hero').hidden=false;state.current=null;history.replaceState(null,'',location.pathname+location.search);window.scrollTo(0,0);
 }
-function buildSearch(){const paths=[...(state.bulletins.boards||[]),...(state.bulletins.featured_notices||[])].map(x=>x.path).concat(state.bulletins.policies||[],state.bulletins.public_guides||[]);state.searchCorpus=paths.map(path=>({path,title:titleOf(state.docs.get(path)||''),body:state.docs.get(path)||''}))}
+function buildSearch(){const paths=(state.bulletins.boards||[]).map(x=>x.path).concat(state.bulletins.featured_notices||[],state.bulletins.policies||[],state.bulletins.public_guides||[]);state.searchCorpus=paths.map(path=>({path,title:titleOf(state.docs.get(path)||''),body:state.docs.get(path)||''}))}
 function search(q){
  const box=$('#search-results');if(!q.trim()){box.hidden=true;return}
  const terms=q.toLowerCase().split(/\s+/).filter(Boolean);
