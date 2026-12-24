@@ -48,3 +48,10 @@ See [index.json](index.json) and [CHANGELOG.md](CHANGELOG.md).
 
 ## Automation status
 A daily scheduled audit is configured to inspect connected N.U sources and public discovery surfaces. It is not a continuous crawler or automatic restoration service; drafts are not published, and public changes remain evidence-gated and individually verified.
+
+
+## GitHub Pages public gateway
+
+The repository root contains the public-facing static gateway (`index.html`, `assets/site.css`, `assets/site.js`). It reads the bulletin boards, featured notices and policies from this repository, then reads the public machine-readable indexes from `N.U-Public-Index` and `N.U-Protocol-Registry`. It does not fetch private repositories or mirror complete third-party works.
+
+To publish the gateway, enable **Settings → Pages → Build and deployment → Deploy from a branch → `main` → `/ (root)`**. Save the setting. The site entry point is `index.html`; no build framework or dependency installation is required. GitHub Pages activation and the resulting live URL must be verified in repository settings after the owner enables it.
