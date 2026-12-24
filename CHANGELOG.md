@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.0 — 2026-12-25
+- Added a responsive static HTML public discovery gateway for GitHub Pages.
+- Connected featured notices, all public boards, public policies and creator guide to the existing bulletin index; connected the central N.U Public Index and public Protocol Registry.
+- Added client-side search, in-page Markdown reading, public work cards and status-boundary notice.
+- Kept private source/archive/analysis repositories outside the public site; no source content or Canon status was changed.
+- GitHub Pages activation remains an owner action and is not claimed as deployed.
+
+# Changelog
+
 ## 1.4.0 — 2026-12-18
 - Added a dedicated featured banner for the already-published foundational article “N.U — Niroo Universe”.
 - Added formal media-publication record med-2026-0009 and public announcement ANN-2026-0013.
