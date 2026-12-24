@@ -70,3 +70,9 @@ Machine validation is not final producer or N.U team approval. Do not list an un
 - [N.U Public Index](https://github.com/niroouniverse-creator/N.U-Public-Index)
 - [N.U Public Announcements](announcements.md)
 - [N.U Public Protocol Registry](https://github.com/niroouniverse-creator/N.U-Protocol-Registry)
+
+## Published S.S narrative work — 2026-12-25
+
+| Publication ID | Title / original URL | Date | Type | Public-network status |
+|---|---|---|---|---|
+| med-2026-0010 | [S.S 1 C *** — STREET STARS: Childhood Origins](https://medium.com/@The.World.of.Xbinshun.TWoXbi/s-s-1-c-street-stars-421fba9bd9aa) | Exact publication date/time not verified; relative-age label observed 2026-12-25 | S.S narrative story / childhood-origin story | PUBLISHED; OWNER-CONFIRMED HUMAN-AND-TEAM-APPROVED STANDARD WORK / NETWORK INCLUSION; indexed as a sample for discovering N.U standards; detailed extraction OPEN; machine validation NOT_TESTED; rights/reuse not inferred; see [NARR-2026-0007](https://github.com/niroouniverse-creator/NU-NARRATIVE-INTELLIGENCE/blob/main/analyses/2026/NARR-2026-0007-ss-1-c-street-stars-standard-reference.md) |
