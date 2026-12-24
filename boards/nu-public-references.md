@@ -155,3 +155,7 @@ This discovery update is recorded in [ANN-2026-0008](announcements.md) and the [
 ## Connected creator note — 2026-11-22
 
 - [Parsi Land Niroo Universe](https://medium.com/@Mobina_Pour_Moradi/parsi-land-niroo-universe-696039feec32) — published 2026-09-19; short public creator/community note on the connected Mobina_Pour_Moradi profile; team-approved for network inclusion. No Canon claim, rights grant or new production approval is implied.
+
+## S.S published standard-work reference — 2026-12-25
+
+- [S.S 1 C *** — STREET STARS: Childhood Origins](https://medium.com/@The.World.of.Xbinshun.TWoXbi/s-s-1-c-street-stars-421fba9bd9aa) — public story by the displayed byline Xbinshun. The owner confirms that it was published as a standard work on an N.U reference page and is human/team-approved for publication and network inclusion. It is indexed as a sample for discovering N.U narrative standards; detailed extraction and machine validation remain separate. No Canon change, rights grant, or full-text mirror is implied. See [NARR-2026-0007](https://github.com/niroouniverse-creator/NU-NARRATIVE-INTELLIGENCE/blob/main/analyses/2026/NARR-2026-0007-ss-1-c-street-stars-standard-reference.md).
