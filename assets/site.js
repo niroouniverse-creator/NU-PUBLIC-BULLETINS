@@ -52,8 +52,8 @@ function renderFeatured(){
 function renderAnnouncements(){
  const md=state.docs.get('boards/announcements.md')||'';
  const section=md.split('## Current public notices')[1]?.split('\n## ')[0]||md;
- const entries=[...section.matchAll(/- \*\*(ANN-[^*]+)\*\*([^\n]*(?:\n(?!\s*\n|## ).*)*)/g)].slice(-6).reverse();
- $('#announcement-list').innerHTML=entries.length?entries.map(m=>'<article class="notice-card"><small>'+esc(m[1])+'</small><h3>'+esc(m[2].replace(/^\s*[—-]\s*/,''))+'</h3><p>'+esc(excerpt(m[0],160))+'</p></article>').join(''):'<p class="loading">اعلان تازه‌ای برای نمایش پیدا نشد.</p>';
+ const entries=section.split('\n').filter(line=>/^- \*\*ANN-/.test(line)).slice(-6).reverse().map(line=>{const m=line.match(/^- \*\*(ANN-[^*]+)\*\*(.*)$/);return m?[m[1],m[2]]:null}).filter(Boolean);
+ $('#announcement-list').innerHTML=entries.length?entries.map(m=>'<article class="notice-card"><small>'+esc(m[0])+'</small><h3>'+esc(m[1].replace(/^\s*[—-]\s*/,''))+'</h3></article>').join(''):'<p class="loading">اعلان تازه‌ای برای نمایش پیدا نشد.</p>';
 }
 function renderWorks(){
  const items=state.publicIndex?.public_sources||[];
