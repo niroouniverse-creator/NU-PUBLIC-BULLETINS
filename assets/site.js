@@ -82,12 +82,12 @@ function home(){
  $('#reader').hidden=true;['featured','announcements','works','boards','protocols'].forEach(id=>document.getElementById(id).hidden=false);
  $('.search-band').hidden=false;$('.hero').hidden=false;state.current=null;history.replaceState(null,'',location.pathname+location.search);window.scrollTo(0,0);
 }
-function buildSearch(){const paths=(state.bulletins.boards||[]).map(x=>x.path).concat(state.bulletins.featured_notices||[],state.bulletins.policies||[],state.bulletins.public_guides||[]);state.searchCorpus=paths.map(path=>({path,title:titleOf(state.docs.get(path)||''),body:state.docs.get(path)||''}))}
+function buildSearch(){const paths=(state.bulletins.boards||[]).map(x=>x.path).concat(state.bulletins.featured_notices||[],state.bulletins.policies||[],state.bulletins.public_guides||[]);const docs=paths.map(path=>({path,title:titleOf(state.docs.get(path)||''),body:state.docs.get(path)||''}));const works=(state.publicIndex?.public_sources||[]).map(x=>({title:x.title,body:x.review_status||'',url:x.url}));state.searchCorpus=docs.concat(works)}
 function search(q){
  const box=$('#search-results');if(!q.trim()){box.hidden=true;return}
  const terms=q.toLowerCase().split(/\s+/).filter(Boolean);
  const hits=state.searchCorpus.map(d=>({...d,score:terms.reduce((n,t)=>n+(d.title.toLowerCase().includes(t)?3:0)+(d.body.toLowerCase().includes(t)?1:0),0)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,12);
- box.hidden=false;box.innerHTML=hits.length?hits.map(x=>'<a class="search-result" href="#doc='+encodeURIComponent(x.path)+'">'+esc(x.title)+'<small>'+esc(x.path)+'</small></a>').join(''):'<p class="loading">نتیجه‌ای پیدا نشد.</p>';
+ box.hidden=false;box.innerHTML=hits.length?hits.map(x=>x.url?'<a class="search-result" href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'<small>PUBLIC SOURCE · '+esc(statusLabel(x.body))+'</small></a>':'<a class="search-result" href="#doc='+encodeURIComponent(x.path)+'">'+esc(x.title)+'<small>'+esc(x.path)+'</small></a>').join(''):'<p class="loading">نتیجه‌ای پیدا نشد.</p>';
 }
 async function init(){
  try{
