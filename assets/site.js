@@ -8,7 +8,7 @@ const rawUrl=(repo,path)=>'https://raw.githubusercontent.com/'+OWNER+'/'+repo+'/
 const sourceUrl=(repo,path)=>'https://github.com/'+OWNER+'/'+repo+'/blob/main/'+path;
 async function getText(url){const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}
 async function getJson(url){return JSON.parse(await getText(url))}
-async function doc(path){if(state.docs.has(path))return state.docs.get(path);const p=getText('./'+path);state.docs.set(path,p);return p}
+async function doc(path){if(state.docs.has(path))return state.docs.get(path);const p=getText('./'+path).then(t=>{state.docs.set(path,t);return t});state.docs.set(path,p);return p}
 function inline(s,path){
  let out=esc(s);
  out=out.replace(/\[([^\]]+)\]\(([^)]+)\)/g,(_,label,href)=>{
@@ -30,7 +30,7 @@ function markdown(md,path){
  const lines=md.replace(/\r/g,'').split('\n');let html='',para=[],list='',table=[];
  const flushPara=()=>{if(para.length){html+='<p>'+para.map(x=>inline(x,path)).join('<br>')+'</p>';para=[]}};
  const flushList=()=>{if(list){html+='</'+list+'>';list=''}};
- const flushTable=()=>{if(table.length){const rows=table.filter(x=>!/^\\s*\|?\s*:?-{3,}/.test(x));if(rows.length){html+='<table>';rows.forEach((row,i)=>{const cells=row.trim().replace(/^\||\|$/g,'').split('|');html+='<tr>'+cells.map(c=>i===0?'<th>'+inline(c.trim(),path)+'</th>':'<td>'+inline(c.trim(),path)+'</td>').join('')+'</tr>'});html+='</table>'}table=[]}};
+ const flushTable=()=>{if(table.length){const rows=table.filter(x=>!/^\s*\|?\s*:?-{3,}/.test(x));if(rows.length){html+='<table>';rows.forEach((row,i)=>{const cells=row.trim().replace(/^\||\|$/g,'').split('|');html+='<tr>'+cells.map(c=>i===0?'<th>'+inline(c.trim(),path)+'</th>':'<td>'+inline(c.trim(),path)+'</td>').join('')+'</tr>'});html+='</table>'}table=[]}};
  for(const line of lines){const t=line.trim();if(!t){flushPara();flushList();flushTable();continue}
   if(t.startsWith('|')){flushPara();flushList();table.push(t);continue}else flushTable();
   const h=t.match(/^(#{1,4})\s+(.+)$/);if(h){flushPara();flushList();html+='<h'+h[1].length+'>'+inline(h[2],path)+'</h'+h[1].length+'>';continue}
