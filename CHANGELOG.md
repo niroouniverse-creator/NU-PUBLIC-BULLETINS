@@ -117,3 +117,9 @@
 - 2026-11-14: Individually opened ten Catrinland works linked from the connected Niroo Univere_N.U catalogue; registered source/archive metadata, updated Public References, Public Keyword Index, latest-works banner and central public index. All are previously published works; full content/continuity/rights review remains pending. One internal same-source sanction inconsistency was preserved in the private archive conflict queue; no private conflict record was linked publicly.
 
 - 2026-11-15: Added standalone SRC-2026-0031 / ARC-2026-0038 traceability for the already-listed “From the Multiverse to the Atom” article; limited reference review found a Read & Le Bihan DOI mismatch; published ANN-2026-0009 and cross-linked the public review notice; updated R26 review_status to PARTIALLY_REVIEWED. No source-page edit, Canon change, rights clearance or new publication.
+
+
+## 2026-12-25 — Single-site consolidation
+- Visitor-facing HTML/CSS/JavaScript gateway retired from this content repository after its content sections were integrated into NU_LIBRARY's single application shell and shared reader.
+- Removed only the competing site files: index.html, assets/site.css and assets/site.js. Their prior versions remain available in Git history; no Markdown/index/media/policy/record content was deleted.
+- NU_LIBRARY is the only public website. This repository remains the canonical machine-readable public-bulletin data source.
